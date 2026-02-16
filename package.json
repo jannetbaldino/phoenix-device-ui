@@ -1,0 +1,15 @@
+{
+  "name": "phoenix-device-ui",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:phone": "npm --workspace apps/phone run dev",
+    "dev:tablet": "npm --workspace apps/tablet run dev",
+    "build:phone": "npm --workspace apps/phone run build",
+    "build:tablet": "npm --workspace apps/tablet run build",
+    "build": "npm run build:phone && npm run build:tablet"
+  }
+}
